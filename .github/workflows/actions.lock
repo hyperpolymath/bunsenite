@@ -37,7 +37,7 @@ workflows:
     '.github/workflows/hypatia-scan.yml':
         - 'metadatastician/standards@4c4951a37b35d1b85ef854371c53e33df302bca8'
     '.github/workflows/instant-sync.yml':
-        - 'peter-evans/repository-dispatch@v4.0.1'
+        - 'peter-evans/repository-dispatch@v4.0.2'
     '.github/workflows/label-triage.yml': []
     '.github/workflows/labels.yml': []
     '.github/workflows/mirror.yml':
@@ -72,13 +72,13 @@ workflows:
     '.github/workflows/publish-obs.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/publish-packages.yml':
-        - 'peter-evans/repository-dispatch@v4.0.1'
+        - 'peter-evans/repository-dispatch@v4.0.2'
     '.github/workflows/publish-scoop.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/publish-winget.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/push-email-notify.yml':
-        - 'dawidd6/action-send-mail@v24'
+        - 'dawidd6/action-send-mail@v25'
     '.github/workflows/release.yml':
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
@@ -87,7 +87,7 @@ workflows:
         - 'actions/upload-artifact@v7.0.2'
         - 'dtolnay/rust-toolchain@v1'
         - 'goto-bus-stop/setup-zig@v2.2.1'
-        - 'softprops/action-gh-release@v3.1.0'
+        - 'softprops/action-gh-release@v3.1.1'
     '.github/workflows/rust-ci.yml':
         - 'metadatastician/standards@4c4951a37b35d1b85ef854371c53e33df302bca8'
     '.github/workflows/scorecard.yml':
@@ -186,9 +186,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'dawidd6/action-send-mail@v24':
-        ref: 'v24'
-        commit: 'sha1-27bf7a883db6de205849f760badd38a1a3ce0dd0'
+    'dawidd6/action-send-mail@v25':
+        ref: 'v25'
+        commit: 'sha1-23dcd4cda5c371c0d0ce1dc09d65d627bf91018d'
         owner_id: 9713907
         repo_id: 222439721
     'denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed':
@@ -309,9 +309,9 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'peter-evans/repository-dispatch@v4.0.1':
-        ref: 'v4.0.1'
-        commit: 'sha1-28959ce8df70de7be546dd1250a005dd32156697'
+    'peter-evans/repository-dispatch@v4.0.2':
+        ref: 'v4.0.2'
+        commit: 'sha1-3f40440ec41d4ddbb8d5547227de8c83cd0ca85d'
         owner_id: 18365890
         repo_id: 220359305
     'slsa-framework/slsa-github-generator@f7dd8c54c2067bafc12ca7a55595d5ee9b75204a':
@@ -319,9 +319,9 @@ dependencies:
         commit: 'sha1-f7dd8c54c2067bafc12ca7a55595d5ee9b75204a'
         owner_id: 80431187
         repo_id: 475074978
-    'softprops/action-gh-release@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-b8fc24e13ab96efed5a0dd7ec0e96411a26065e3'
+    'softprops/action-gh-release@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-4b16ca36ffa01f3b44351ceb81325d21f48602d5'
         owner_id: 2242
         repo_id: 204253808
     'step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a':
