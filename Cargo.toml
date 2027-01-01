@@ -30,7 +30,7 @@ path = "src/main.rs"
 [dependencies]
 # Parsing/evaluation does not use Nickel's Markdown, documentation, REPL or
 # formatter features. Avoid their optional dependency trees (and advisories).
-nickel-lang-core = { version = "0.19.0", default-features = false }
+nickel-lang-core = { version = "0.20.0", default-features = false }
 
 # Serialization
 serde = { version = "1.0", features = ["derive"] }
