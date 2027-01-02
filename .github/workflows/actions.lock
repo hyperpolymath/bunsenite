@@ -67,7 +67,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/publish-macports.yml':
         - 'actions/checkout@v7.0.1'
-    '.github/workflows/publish-nixpkgs.yml':
+    '.github/workflows/publish-guix.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/publish-obs.yml':
         - 'actions/checkout@v7.0.1'
